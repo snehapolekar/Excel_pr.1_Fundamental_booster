@@ -110,6 +110,11 @@ Excel functions. It helps build confidence in data entry, formatting,
 logical calculations, conditional analysis, lookups, text handling, and
 dynamic data retrieval.
 
+# 📸Explanation video :
+
+https://drive.google.com/file/d/1CFBaLr5zCZEGPF53qhviDjfIdEE3mY8j/view?usp=sharing
+
+
 ## 👩‍💻 Author
 
 Linkedin ID : www.linkedin.com/in/sneha-polekar-1a8022415
